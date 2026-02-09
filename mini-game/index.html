@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Game</title>
+  <style>
+    html,body{height:100%;margin:0;background:#0f1115;color:#e6e6e6;font-family:system-ui}
+    .wrap{height:100%;display:grid;place-items:center;gap:10px}
+    canvas{background:#141822;border:1px solid #2a3140;border-radius:12px}
+    .hud{display:flex;gap:14px;align-items:center;font-size:14px;opacity:.9}
+    .btn{cursor:pointer;border:1px solid #2a3140;background:#141822;color:#e6e6e6;padding:8px 12px;border-radius:10px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div>Score: <b id="score">0</b></div>
+      <div>Best: <b id="best">0</b></div>
+      <button class="btn" id="restart">Restart</button>
+      <div style="opacity:.8">조작: ← → / 목표: 떨어지는 공 피하기</div>
+    </div>
+    <canvas id="c" width="720" height="420"></canvas>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
